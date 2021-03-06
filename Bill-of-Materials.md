@@ -11,6 +11,6 @@ The bill of materials will include links to the parts sourced from these two sto
 * T NT 1/2 sized Breadboard 1 [EE](https://elmwoodelectronics.ca/products/adafruit-half-size-breadboard) [CED](https://chicagodist.com/products/adafruit-half-size-breadboard) (this is for a no soldering route)
 * T NT Breadboard wire bundle 1 [EE](https://elmwoodelectronics.ca/products/breadboarding-wire-bundle) [CED] (https://chicagodist.com/products/breadboarding-wire-bundle)
 * T 5mm LED 1 [EE](https://elmwoodelectronics.ca/products/12903) [CED](https://chicagodist.com/products/diffused-red-5mm-led-25-pack) Note for CED this is 1-color pack of 25
-* T 5mm LED holder 2 [EE](https://elmwoodelectronics.ca/products/11147) [CED] (https://chicagodist.com/products/5mm-chromed-metal-narrow-bevel-led-holder-pack-of-5) Note CED is a 5-pack. Quantity to purchase 1.
+* T 5mm LED holder 2 [EE](https://elmwoodelectronics.ca/products/11147) [CED](https://chicagodist.com/products/5mm-chromed-metal-narrow-bevel-led-holder-pack-of-5) Note CED is a 5-pack. Quantity to purchase 1.
 * T Toggle switch 1 [EE](https://elmwoodelectronics.ca/products/mini-panel-mount-spdt-toggle-switch) [CED] (https://chicagodist.com/products/mini-panel-mount-spdt-toggle-switch)
 * T NT Quick connect wire pairs 1 [EE] (https://elmwoodelectronics.ca/products/arcade-button-quick-connect-wire-pair-set-of-10-pairs) [CED](https://chicagodist.com/products/adafruit-arcade-button-quick-connect-wire-pair-set-of-10-pairs)
