@@ -6,7 +6,7 @@ The bill of materials will include links to the parts sourced from these two sto
 
 * T NT 10K ohm resistors 1 [EE](https://elmwoodelectronics.ca/products/14491) [CED](https://chicagodist.com/products/through-hole-resistors-10k-ohm-5-1-4w-pack-of-25)
 * T 330 ohm resistors 1 [EE](https://elmwoodelectronics.ca/products/14490) CED No listing
-* T NT 28mm Arcade button 3 [EE](https://elmwoodelectronics.ca/products/illuminated-arcade-buttons-28mm)[CED](https://chicagodist.com/products/arcade-button-30mm-translucent-clear) Note CED's arcade button is a 30mm
+* T NT 28mm Arcade button 3 [EE](https://elmwoodelectronics.ca/products/illuminated-arcade-buttons-28mm) [CED](https://chicagodist.com/products/arcade-button-30mm-translucent-clear) Note CED's arcade button is a 30mm
 * T NT Arduino Micro 1 [EE](https://elmwoodelectronics.ca/products/arduino-micro) [CED](https://chicagodist.com/products/arduino-micro)
 * T NT 1/2 sized Breadboard 1 [EE](https://elmwoodelectronics.ca/products/adafruit-half-size-breadboard) [CED](https://chicagodist.com/products/adafruit-half-size-breadboard) (this is for a no soldering route)
 * T NT Breadboard wire bundle 1 [EE](https://elmwoodelectronics.ca/products/breadboarding-wire-bundle) [CED](https://chicagodist.com/products/breadboarding-wire-bundle)
