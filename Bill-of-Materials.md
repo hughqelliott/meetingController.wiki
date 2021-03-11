@@ -14,5 +14,5 @@ The bill of materials will include links to the parts sourced from these two sto
 * T 5mm LED holder 2 [EE](https://elmwoodelectronics.ca/products/11147) [CED](https://chicagodist.com/products/5mm-chromed-metal-narrow-bevel-led-holder-pack-of-5) Note CED is a 5-pack. Quantity to purchase 1.
 * T Toggle switch 1 [EE](https://elmwoodelectronics.ca/products/mini-panel-mount-spdt-toggle-switch) [CED](https://chicagodist.com/products/mini-panel-mount-spdt-toggle-switch)
 * T Alternative Toggle switch [EE](https://elmwoodelectronics.ca/products/on-off-power-button-pushbutton-toggle-switch) [CED](https://chicagodist.com/products/on-off-power-button-pushbutton-toggle-switch)
-* T NT Quick connect wire pairs 1 [EE] (https://elmwoodelectronics.ca/products/arcade-button-quick-connect-wire-pair-set-of-10-pairs) [CED](https://chicagodist.com/products/adafruit-arcade-button-quick-connect-wire-pair-set-of-10-pairs)
+* T NT Quick connect wire pairs 1 [EE](https://elmwoodelectronics.ca/products/arcade-button-quick-connect-wire-pair-set-of-10-pairs) [CED](https://chicagodist.com/products/adafruit-arcade-button-quick-connect-wire-pair-set-of-10-pairs)
 * T NT USB MicroB to USB A cable [EE](https://elmwoodelectronics.ca/products/usb-a-male-to-usb-micro-b-cable-3ft) [CED](https://chicagodist.com/products/usb-cable-a-microb)
