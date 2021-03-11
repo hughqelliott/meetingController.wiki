@@ -16,3 +16,4 @@ The bill of materials will include links to the parts sourced from these two sto
 * T Alternative Toggle switch [EE](https://elmwoodelectronics.ca/products/on-off-power-button-pushbutton-toggle-switch) [CED](https://chicagodist.com/products/on-off-power-button-pushbutton-toggle-switch)
 * T NT Quick connect wire pairs 1 [EE](https://elmwoodelectronics.ca/products/arcade-button-quick-connect-wire-pair-set-of-10-pairs) [CED](https://chicagodist.com/products/adafruit-arcade-button-quick-connect-wire-pair-set-of-10-pairs)
 * T NT USB MicroB to USB A cable [EE](https://elmwoodelectronics.ca/products/usb-a-male-to-usb-micro-b-cable-3ft) [CED](https://chicagodist.com/products/usb-cable-a-microb)
+*T NT Laser cut box
